@@ -38,6 +38,12 @@ Error Code Category Table. Use this table to identify the error/exception cause.
 | Database Structure Errors | ModelException: 1020204 | NGFramer\NGFramerPHPBase\model\DbModel | updateOne | Unable to update data in a view structure. |
 | Database Structure Errors | ModelException: 1020205 | NGFramer\NGFramerPHPBase\model\DbModel | deleteOne | Unable to delete data in a view structure. |
 | Data Retrieval Errors | ModelException: 1020301 | NGFramer\NGFramerPHPBase\model\DbModel | selectOne | No data found in the database. |
+| Data Validation Errors | AppException: 1021001 | NGFramer\NGFramerPHPBase\Helper\FieldsValidationHelper | validateRequired | Missing required field $fieldName error |
+| Data Validation Errors | AppException: 1021002 | NGFramer\NGFramerPHPBase\Helper\FieldsValidationHelper | validateRequired | Missing required field $fieldName error |
+| Data Validation Errors | AppException: 1021003 | NGFramer\NGFramerPHPBase\Helper\FieldsValidationHelper | typeValidation | Invalid field value type. |
+| Data Validation Errors | AppException: 1021004 | NGFramer\NGFramerPHPBase\Helper\FieldsValidationHelper | typeValidation | Invalid field value type. |
+| Data Validation Errors | AppException: 1021005 | NGFramer\NGFramerPHPBase\Helper\FieldsValidationHelper | typeValidation | Invalid field value type. |
+| Data Validation Errors | AppException: 1021006 | NGFramer\NGFramerPHPBase\Helper\FieldsValidationHelper | typeValidation | Invalid field value type. |
 
 
 As for now, this is not stable and might change later in future. Once we reach stability, we shall remove the end message. Thank you for your understanding.
